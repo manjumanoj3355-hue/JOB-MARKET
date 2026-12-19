@@ -2,6 +2,9 @@
 
 An interactive Power BI dashboard analyzing job market trends, salary averages, and job demand across major Indian cities and roles.
 
+## Dashboard Preview
+![Dashboard Screenshot](job_market_analsis.png)
+
 ## Project Goal
 To visualize and compare job counts and average salaries (LPA) across different cities and job roles.
 
@@ -13,9 +16,6 @@ To visualize and compare job counts and average salaries (LPA) across different 
 * Salary (LPA) and job count by role
 * Interactive City slicer filtering
 
-## Dashboard Preview
-![Dashboard Screenshot](dashboard.png)
-
 ## Files in This Repository
 * `JOB_MARKET_ANALYSIS2.pbix` – Power BI dashboard file
-* `dashboard.png` – Dashboard preview screenshot
+* `job_market_analsis.png` – Dashboard preview screenshot
